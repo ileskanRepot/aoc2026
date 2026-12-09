@@ -45,7 +45,7 @@ pub fn part1(fname: String) -> String {
   let len_pass: usize = splitted[2].split(' ').collect::<Vec<&str>>()[2].parse().expect("Should be int");
 
   let pass = brute(seed, start_pass, len_pass);
-  println!("Pass {}", pass);
+  // println!("Pass {}", pass);
 
   return pass;
 }
@@ -64,7 +64,7 @@ pub fn part2(fname: String) -> String {
     let ret_ret = rec(seed_len, start_pass-1+ii);
     let ret_ch = seed.clone().chars().nth(ret_ret).expect("Should be in arr");
     ret[ii] = ret_ch;
-    println!("ret_ch {}", ret_ch);
+    // println!("ret_ch {}", ret_ch);
   }
   let ret_str: String = ret.iter().collect();
 
